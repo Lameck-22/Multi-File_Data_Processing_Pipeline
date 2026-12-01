@@ -2,7 +2,7 @@
 
 An automated ETL (Extract, Transform, Load) pipeline built in Python to discover, validate, clean, and consolidate daily Point-of-Sale (POS) transaction CSV files from Soko Fresh Supermarkets branches across Nairobi, Mombasa, Kisumu, and Nakuru.
 
-## 📋 Problem Statement
+##  Problem Statement
 
 Every night, branch till systems export daily sales data into a shared directory. However, raw exports frequently contain operational anomalies:
 * Missing or blank required fields.
@@ -14,7 +14,7 @@ This pipeline automates the ingestion process—isolating trustworthy records fo
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 * **Dynamic File Discovery:** Uses `pathlib.Path.glob` to automatically locate and chronologically sort all matching `transactions_*.csv` files without requiring code changes as new files arrive.
 * **Schema Validation & Alias Mapping:** Validates headers using Python `set` operations and handles known POS column renames gracefully.
@@ -24,7 +24,7 @@ This pipeline automates the ingestion process—isolating trustworthy records fo
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Multi-File_Data_Processing_Pipeline/
@@ -41,7 +41,7 @@ Multi-File_Data_Processing_Pipeline/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 * Python 3.8 or higher
